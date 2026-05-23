@@ -1,0 +1,6 @@
+{
+  "name": "CB MOOD Store",
+  "description": "An online store featuring Free Fire panel and guild services, dynamic management via Telegram Admin Bot, and automated order placement notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
